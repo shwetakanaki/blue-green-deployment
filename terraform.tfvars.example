@@ -1,0 +1,7 @@
+aws_region           = "ap-south-1"
+project_name         = "jenkins-bg-app"
+app_ami_id           = "ami-xxxxxxxxxxxxxxxxx"
+artifact_bucket_name = "replace-with-unique-bucket-name"
+key_name             = "my-keypair"
+create_jenkins_server = true
+jenkins_ami_id       = "ami-xxxxxxxxxxxxxxxxx"

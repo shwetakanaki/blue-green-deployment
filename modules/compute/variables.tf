@@ -1,0 +1,13 @@
+variable "project_name" { type = string }
+variable "ami_id" { type = string }
+variable "instance_type" { type = string }
+variable "private_subnets" { type = list(string) }
+variable "app_sg_id" { type = string }
+variable "instance_profile_name" { type = string }
+variable "key_name" { type = string }
+variable "blue_target_group_arn" { type = string }
+variable "green_target_group_arn" { type = string }
+variable "min_size" { type = number }
+variable "max_size" { type = number }
+variable "desired_capacity_blue" { type = number }
+variable "desired_capacity_green" { type = number }
